@@ -1,0 +1,35 @@
+RELATÓRIO AUXILIAR - FILTRAGEM DE IMAGENS
+
+Imagem: imagem de teste padrão gerada pelo próprio projeto (512x512)
+Tamanho: 512x512 pixels
+Profundidade: 8 bits por pixel, monocromática
+PDF: output\pdf\relatorio_trabalho_9_2_filtragem_imagens.pdf
+
+Processamentos:
+01. Passa-baixas 3x3: 01_passa_baixas_media_3x3.png
+02. Passa-baixas 7x7: 02_passa_baixas_media_7x7.png
+03. Passa-altas 3x3: 03_passa_altas_inverso_3x3.png
+    Visualização salva com deslocamento +128 para representar valores negativos.
+04. Passa-altas 7x7: 04_passa_altas_inverso_7x7.png
+    Visualização salva com deslocamento +128 para representar valores negativos.
+05. DFT passa-baixas pi/2 em x e y: 05_dft_passa_baixas_pi_2_xy.png
+    Máscara DFT: 05_dft_passa_baixas_pi_2_xy_filtro_dft.png
+    Espectro filtrado: 05_dft_passa_baixas_pi_2_xy_dft_filtrada.png
+06. DFT passa-baixas pi/4 em x e y: 06_dft_passa_baixas_pi_4_xy.png
+    Máscara DFT: 06_dft_passa_baixas_pi_4_xy_filtro_dft.png
+    Espectro filtrado: 06_dft_passa_baixas_pi_4_xy_dft_filtrada.png
+07. DFT passa-altas pi/2 em x e y: 07_dft_passa_altas_pi_2_xy.png
+    Visualização salva com deslocamento +128 para representar valores negativos.
+    Máscara DFT: 07_dft_passa_altas_pi_2_xy_filtro_dft.png
+    Espectro filtrado: 07_dft_passa_altas_pi_2_xy_dft_filtrada.png
+08. DFT passa-altas pi/4 em x e y: 08_dft_passa_altas_pi_4_xy.png
+    Visualização salva com deslocamento +128 para representar valores negativos.
+    Máscara DFT: 08_dft_passa_altas_pi_4_xy_filtro_dft.png
+    Espectro filtrado: 08_dft_passa_altas_pi_4_xy_dft_filtrada.png
+09. DFT passa-baixas pi/8 horizontal: 09_dft_passa_baixas_pi_8_horizontal.png
+    Máscara DFT: 09_dft_passa_baixas_pi_8_horizontal_filtro_dft.png
+    Espectro filtrado: 09_dft_passa_baixas_pi_8_horizontal_dft_filtrada.png
+10. DFT passa-altas pi/8 horizontal: 10_dft_passa_altas_pi_8_horizontal.png
+    Visualização salva com deslocamento +128 para representar valores negativos.
+    Máscara DFT: 10_dft_passa_altas_pi_8_horizontal_filtro_dft.png
+    Espectro filtrado: 10_dft_passa_altas_pi_8_horizontal_dft_filtrada.png
