@@ -7,6 +7,8 @@ __pycache__/
 
 # Temporary files
 tmp/
+output/
+report/
 *.tmp
 *.bak
 
